@@ -1,3 +1,8 @@
+4.3.0
+------
+* DnD - Forest Plants Table adjusted to modern formatting
+* PF2e - Finished the plants beginning with T
+
 4.2.0
 ------
 * DnD - Coastal Plants Table adjusted to modern formatting
